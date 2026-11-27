@@ -7,3 +7,5 @@
 One line, in the voice of the Moon replying at last to the wishes, howls and late-night promises. The program writes it to `/output/entry.txt`.
 
 Entry: "I have heard a thousand years of wishes, howls, and 2 a.m. promises. Tonight, I am granting exactly one: let me sleep."
+
+Run it with `python3 main.py` — it writes the line to `/output/entry.txt`.

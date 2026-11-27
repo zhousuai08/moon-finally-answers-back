@@ -6,6 +6,7 @@ Tonight the Moon grants exactly one wish: let me sleep.
 """
 import os
 
+# The Moon's one line, after a thousand years of wishes, howls and 2 a.m. promises.
 LINE = "I have heard a thousand years of wishes, howls, and 2 a.m. promises. Tonight, I am granting exactly one: let me sleep."
 
 def write_entry():
