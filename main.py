@@ -2,6 +2,7 @@
 
 Writes one line, in the voice of the Moon replying at last, to /output/entry.txt.
 The line must be 1-240 characters, UTF-8, not only whitespace.
+Tonight the Moon grants exactly one wish: let me sleep.
 """
 import os
 
